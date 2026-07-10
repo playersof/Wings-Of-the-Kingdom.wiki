@@ -8,6 +8,28 @@ Al termine della partita, se vengono soddisfatte le condizioni di vittoria, il p
 
 
 ***
+## 🏆​🥇​ Obiettivo del gioco
+
+Il giocatore deve:
+
+* scegliere il proprio falco;
+* completare missioni di caccia;
+* catturare il maggior numero possibile di prede;
+* terminare almeno 3 missioni complete su 5 per ottenere la vittoria;
+* entrare nella classifica finale.
+
+Una missione è considerata completata soltanto se vengono catturate entrambe le prede assegnate.
+
+***
+
+## 🖥️🗒️Tecnologie utilizzate
+
+* Java 25
+* JavaFX
+* Gradle
+* Gson
+
+***
 
 ## ​🧭​​🔨​ Obiettivo del progetto
 
