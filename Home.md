@@ -1,4 +1,4 @@
-# 🎮​🦅​ Wings of the Kingdom 🎮​🦅​
+# 🎮​🦅​ Wings of the Kingdom
 
 **Wings of the Kingdom** è un **GDR strategico a turni** sviluppato in Java e JavaFX ispirato al mondo della falconeria medievale.
 
