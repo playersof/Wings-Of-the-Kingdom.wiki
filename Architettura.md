@@ -48,5 +48,4 @@ Si occupa di:
 
 ## 💾​ Persistence
 
-Tramite Gson gestisce il salvataggio dei punteggi realizzati dai giocatori in un file JSON che rappresenta la classifica dei migliori 5 giocatori,
-controllando di volta in volta i punteggi già esistenti, confronta il nuovo punteggio con la classifica attuale, e, se risulta essere migliore di almeno 1 dei punteggi già esistenti , la classifica viene aggiornata automaticamente. Questo è stato realizzato grazie all'utilizzo di uno Stream
+Tramite Gson gestisce il salvataggio dei punteggi realizzati dai giocatori in un file JSON che rappresenta la classifica dei migliori 5 giocatori. Ad ogni partita vinta, il nuovo punteggio viene aggiunto alla lista completa dei punteggi già salvati; l'intera lista viene poi riordinata dal migliore al peggiore (sfruttando l'interfaccia `Comparable` implementata da `Punteggio`, che confronta prima per missioni completate e, a parità, per prede catturate) e vengono mantenuti solo i primi 5 elementi, sovrascrivendo il file. Questo è stato realizzato grazie all'utilizzo di uno **Stream** (sorted() seguito da limit(5)).
