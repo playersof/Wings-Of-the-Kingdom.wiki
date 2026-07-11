@@ -1,4 +1,4 @@
-###🧍​Creazione del falconiere
+### ​🧍​Creazione del falconiere
 Viene chiesto al giocatore di inserire un nome per creare il falconiere.
 
 ***
@@ -13,7 +13,7 @@ Una volta scelto il falco, il falconiere si trova ad affrontare una serie di mis
 
 ***
 
-###  Azioni
+### 🪶​ Azioni
  Prima di affrontare ogni missione al falconiere viene data la possibilità di eseguire un azione sul proprio falco, queste azioni includono:
 - Nutri >  Permette di ridurre la fame del falco
 - Riposa > Permette di aumentare l' energia del falco
@@ -26,9 +26,10 @@ Queste azioni sono fondamentali per determinare la vittoria o la sconfitta delle
 
 ***
 
-### Preda
+### 🐇​ Preda
 
-La preda invece ha :
+Le prede possono essere di vario tipo o ripetersi per due volte in una missione, la scelta avviene in maniera randomica grazie alla funzione `Math.Random()` si differenziano per difficolta, fame generata ed energia richiesta:
+
 * Difficolta: un valore che viene considerato come malus in una caccia
 * Fame generata: La fame che verrà aggiunta alle statistiche del falco già esistenti a fine di ogni caccia persa
 * Energia richiesta: Un valore che verrà sottratto all'energia del falco indipendentemente dall'esito della caccia
@@ -39,7 +40,7 @@ Vengono dunque affrontate due prede per missione con una sola azione a missione,
 
 ***
 
-### Fine missione
+### ⌛ Fine missione
 
 A fine missione viene mostrata una schermata che indica: "Missione superata" o "Missione fallita".
 Una missione è considerata superata se entrambe le prede sono state catturate. 
@@ -50,13 +51,13 @@ Assieme a questo vengono mostrate le statistiche aggiornate del falco a fine mis
 Il gioco continua fino al raggiungimento delle 5 missioni.
 
 ***
-### Fine partita
+### 🕹️​ Fine partita
 
 La partita finisce quando il giocatore ha completato le 5 missioni o termina automaticamente dichiarando sconfitta se il falco raggiunge 100 di fame.
 Se il giocatore ha completato almeno 3 missioni allora la partita può considerarsi vinta altrimenti no.
 
 ***
 
-### Classifica
+### 🏆​ Classifica
 
 La classifica mostra i 5 migliori giocatori ordinati per numero di missioni completate e, in caso di pareggio, per prede catturate. In caso di parità i giocatori vengono mostrati nell'ordine temporale di chi è stato il primo ad affrontare le sfide.
