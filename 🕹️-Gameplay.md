@@ -24,6 +24,8 @@ Queste azioni sono fondamentali per determinare la vittoria o la sconfitta delle
 * L'energia è necessaria al successo di una caccia: se scende sotto la soglia minima (30), il falco è troppo sfinito per cacciare e ogni caccia fallisce automaticamente, indipendentemente dalle altre statistiche. A differenza della fame, un'energia bassa non causa un game over immediato: è una condizione temporanea, da cui il falconiere può ancora riprendersi scegliendo l'azione Riposa prima della missione successiva a patto di non accumulare nel frattempo troppe prede perse.
 * L'addestramento aumenta le probabilità di successo in una caccia, agendo come bonus nella formula di valutazione.
 
+Questa distinzione è intenzionale: la fame rappresenta una condizione vitale e irreversibile (un falco non sopravvive alla fame estrema), mentre l'energia rappresenta una condizione di stanchezza temporanea e recuperabile. Le due statistiche non sono quindi trattate in modo simmetrico nel game design.
+
 ***
 
 ### 🐇​ Preda
@@ -53,8 +55,10 @@ Il gioco continua fino al raggiungimento delle 5 missioni.
 ***
 ### 🎯 Fine partita
 
-La partita finisce quando il giocatore ha completato le 5 missioni o termina automaticamente dichiarando sconfitta se il falco raggiunge 100 di fame.
-Se il giocatore ha completato almeno 3 missioni allora la partita può considerarsi vinta altrimenti no.
+La partita termina in una delle seguenti situazioni: 
+* il giocatore ha completato le 5 missioni disponibili
+* il falco muore per fame eccessiva (100 di fame), oppure il numero di prede perse raggiunge la soglia critica (5). 
+* Se il giocatore ha completato almeno 3 missioni su 5 prima che si verifichi una condizione di sconfitta, la partita è considerata vinta.
 
 ***
 
