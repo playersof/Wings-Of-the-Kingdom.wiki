@@ -51,7 +51,7 @@ Assieme a questo vengono mostrate le statistiche aggiornate del falco a fine mis
 Il gioco continua fino al raggiungimento delle 5 missioni.
 
 ***
-### 🕹️​ Fine partita
+### 🎯 Fine partita
 
 La partita finisce quando il giocatore ha completato le 5 missioni o termina automaticamente dichiarando sconfitta se il falco raggiunge 100 di fame.
 Se il giocatore ha completato almeno 3 missioni allora la partita può considerarsi vinta altrimenti no.
