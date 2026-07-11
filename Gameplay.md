@@ -1,19 +1,19 @@
-### Creazione del falconiere
+###🧍​Creazione del falconiere
 Viene chiesto al giocatore di inserire un nome per creare il falconiere.
 
 ***
 
-### Scelta del falco
+### 🦅 Scelta del falco
 In seguito il giocatore sceglie un falco in base alle possibili scelte disponibili, i falchi si differenziano tra loro per le statistiche inziali.
 
 ***
 
-### Missioni
+### ⚔️​ Missioni
 Una volta scelto il falco, il falconiere si trova ad affrontare una serie di missioni (5 per la precisione) che dovrà superare con successo per accedere alla classifica finale.
 
 ***
 
-### Azioni
+###  Azioni
  Prima di affrontare ogni missione al falconiere viene data la possibilità di eseguire un azione sul proprio falco, queste azioni includono:
 - Nutri >  Permette di ridurre la fame del falco
 - Riposa > Permette di aumentare l' energia del falco
