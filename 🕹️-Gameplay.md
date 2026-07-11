@@ -64,4 +64,4 @@ La partita termina in una delle seguenti situazioni:
 
 ### 🏆​ Classifica
 
-La classifica mostra i 5 migliori giocatori ordinati per numero di missioni completate e, in caso di pareggio, per prede catturate. In caso di parità i giocatori vengono mostrati nell'ordine temporale di chi è stato il primo ad affrontare le sfide.
+La classifica mostra i 5 migliori giocatori, ordinati per numero di missioni completate e, in caso di parità, per numero di prede catturate. Solo i punteggi ottenuti da una partita vinta (almeno 3 missioni completate su 5) vengono salvati e possono entrare in classifica.
