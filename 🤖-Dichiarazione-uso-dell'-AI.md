@@ -43,8 +43,14 @@ In particolare, il supporto dell'IA è stato impiegato per:
 * confronto e revisione di scelte progettuali (ad esempio organizzazione dell'architettura MVC, responsabilità delle classi e suddivisione della logica applicativa)
 * assistenza nella risoluzione di errori di compilazione, configurazione e integrazione con Gradle e JavaFX;
 
-Tutto il codice del model, dei service, del controller e la logica di gioco
-è stato scritto autonomamente dall'autrice del progetto. Il supporto AI è
-stato utilizzato principalmente per validare le scelte progettuali,
-individuare e correggere errori, e chiarire concetti tecnici specifici,
-sotto costante guida e verifica critica da parte dell'autrice.
+***
+
+Tutto il codice è stato:
+
+* compreso e modificato manualmente
+* adattato alla struttura del progetto
+* testato e corretto personalmente
+
+il codice del model, dei service, del controller e la logica di gioco è stato scritto autonomamente dall'autrice del progetto. 
+
+Il supporto AI è stato utilizzato principalmente per validare le scelte progettuali, individuare e correggere errori, e chiarire concetti tecnici specifici, sotto costante guida e verifica critica da parte dell'autrice.
