@@ -1,5 +1,3 @@
-# 🏗️ Architettura del progetto
-
 Il progetto è stato sviluppato seguendo il modello Model View Control e integrando la Persistence basandosi dunque sulla separazione, tramite packages, tra:
 
 * logica di gioco
