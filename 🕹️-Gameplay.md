@@ -20,7 +20,7 @@ Una volta scelto il falco, il falconiere si trova ad affrontare una serie di mis
 - Allena > Permette di aumentare il livello di addestramento del falco, riducendo però l'energia ed aumentando la fame
 
 Queste azioni sono fondamentali per determinare la vittoria o la sconfitta delle missioni perchè durante ogni caccia le prede modificheranno le statistiche del falco che le dovrà cacciare, riducendo dunque la loro energia e diminuendo o aumentando la loro fame in base al successo o meno di ogni caccia. 
-* La fame è la statistica più critica: se raggiunge 100, il falco muore per inedia e la partita termina immediatamente in sconfitta, indipendentemente da quante missioni fossero già state completate. È una condizione irreversibile, non recuperabile nemmeno con l'azione Nutri della missione successiva.
+* La fame è la statistica più critica: se raggiunge 100, il falco muore e la partita termina immediatamente in sconfitta, indipendentemente da quante missioni fossero già state completate. È una condizione irreversibile, non recuperabile nemmeno con l'azione Nutri della missione successiva.
 * L'energia è necessaria al successo di una caccia: se scende sotto la soglia minima (30), il falco è troppo sfinito per cacciare e ogni caccia fallisce automaticamente, indipendentemente dalle altre statistiche. A differenza della fame, un'energia bassa non causa un game over immediato: è una condizione temporanea, da cui il falconiere può ancora riprendersi scegliendo l'azione Riposa prima della missione successiva a patto di non accumulare nel frattempo troppe prede perse.
 * L'addestramento aumenta le probabilità di successo in una caccia, agendo come bonus nella formula di valutazione.
 
