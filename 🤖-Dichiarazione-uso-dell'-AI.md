@@ -44,12 +44,13 @@ In particolare, il supporto dell'IA è stato impiegato per:
 * assistenza nella risoluzione di errori di compilazione, configurazione e integrazione con Gradle e JavaFX;
 
 ***
+# ​⚠️ Intervento Personale
 
-Tutto il codice è stato:
+L'intero codice è stato:
 
-* compreso e modificato manualmente
-* adattato alla struttura del progetto
-* testato e corretto personalmente
+* revisionato e personalizzato manualmente.
+* adeguato alla struttura del progetto.
+* sottoposto a test e corretto personalmente.
 
 il codice del model, dei service, del controller e la logica di gioco è stato scritto autonomamente dall'autrice del progetto. 
 
