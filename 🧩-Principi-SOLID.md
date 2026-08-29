@@ -16,12 +16,8 @@ tramite interfaccia `Azione` (Strategy pattern):
 `GameControl` esegue qualsiasi azione ricevuta senza conoscerne il tipo specifico,
 permettendo di aggiungere nuove azioni senza modificare il controller.
 
-In linea generale il codice risulta aperto a nuove implementazioni e quasi del tutto chiuso a nuove modifiche in caso di estendibilità
-dato che per `FalcoFactory` e `GeneratoreMissioniCasuali` si è invece scelto uno
-**switch expression** per la creazione delle entità: questa soluzione richiede
-di modificare la classe per aggiungere un nuovo tipo di falco o preda, e non
-rispetta quindi l'OCP in senso stretto ma rimane comunque aderente agli strumenti visti a lezione permette comunque estendibilità
-
+In linea generale il codice risulta aperto a nuove implementazioni e quasi del tutto chiuso a nuove modifiche in caso di estendibilità:
+i dati di ogni tipo di falco e di preda (nome, statistiche iniziali, immagine) sono centralizzati rispettivamente negli enum `TipoFalco` e `TipoPreda`, cosicché la schermata di scelta del falco (`SchermataSceltaFalco`) e il caricamento delle immagini (`Immagini`) restano del tutto invariati anche aggiungendo un nuovo tipo. Resta invece necessario modificare `FalcoFactory` e `GeneratoreMissioniCasuali`, che usano uno switch expression per la creazione delle entità concrete: questo non rispetta l'OCP in senso stretto, ma limita al minimo i punti di modifica necessari.
 ## 🔹 Liskov Substitution Principle
 
 Le sottoclassi di `Falco` (`Pellegrino`, `Harris`, `Astore`) e di `Preda`
