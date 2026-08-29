@@ -41,8 +41,4 @@ a fornire ulteriori metodi superflui.
 dall'implementazione concreta `ClassificaRepositoryFile`, ricevuta tramite
 dependency injection nel costruttore. Questo permetterebbe di sostituire la
 persistenza (es. con un database) senza modificare il controller.
-Le altre dipendenze del controller (`FalcoFactory`, `ValutatoreCaccia`,
-`GeneratoreMissioniCasuali`) sono invece istanziate direttamente, poiché non
-esiste per queste classi alcuna implementazione alternativa prevista: l'uso
-della dependency injection è stato applicato in modo selettivo, solo dove
-comporta un reale beneficio pratico.
+`GameControl` dipende esclusivamente da astrazioni per tutte le sue collaborazioni esterne: riceve `ClassificaRepository` (interfaccia), `GeneratoreMissioniCasuali`, `ValutatoreCaccia` e `FalcoFactory` tutte tramite dependency injection nel costruttore, invece di istanziarle direttamente al proprio interno. Questo permette non solo di sostituire la persistenza (es. con un database) senza modificare il controller, ma anche di sostituire la formula di valutazione della caccia o la sorgente di casualità (es. per rendere l'esito deterministico in fase di test) senza toccare `GameControl`. Il punto di composizione dell'applicazione, dove le implementazioni concrete vengono effettivamente costruite, è unico ed è `GameApp`, il punto d'ingresso JavaFX.
