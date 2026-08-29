@@ -8,12 +8,7 @@ specifico.
 
 ## 🦉 Aggiunta di nuovi tipi di falco o preda
 
-`FalcoFactory` e `GeneratoreMissioniCasuali` usano uno switch expression:
-aggiungere un nuovo tipo richiede di modificare la classe (nuovo case),
-quindi non rispettano l'OCP in senso stretto. Questo limite è stato accettato
-consapevolmente in favore dell'uso di strumenti visti direttamente a lezione,
-a scapito di una soluzione più estendibile (una Map<String, Supplier<...>>)
-che era comunque stata valutata in fase di progettazione.
+I dati che caratterizzano ogni tipo di falco e di preda (nome, statistiche iniziali, immagine) sono centralizzati rispettivamente negli enum `TipoFalco` e `TipoPreda`, invece di essere duplicati tra sottoclassi, factory/generatori e view. Aggiungere un nuovo tipo richiede quindi: una nuova costante nell'enum, una nuova sottoclasse, e un nuovo case nello switch expression di `FalcoFactory` (o `GeneratoreMissioniCasuali`) — ma non richiede più alcuna modifica a Immagini né a `SchermataSceltaFalco`, che derivano automaticamente i propri dati dagli enum. Lo switch expression nelle factory resta comunque un punto di modifica necessario, quindi non si rispetta l'OCP in senso stretto: questo limite è stato accettato consapevolmente in favore dell'uso di strumenti visti direttamente a lezione, a scapito di una soluzione più estendibile (una Map<TipoFalco, Supplier<Falco>>, valutata anche in fase di progettazione) che avrebbe eliminato anche quest'ultimo punto di modifica.
 
 ## 🪡​ Estendibilità del numero di prede/missioni
 
